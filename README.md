@@ -5,6 +5,9 @@ This project is an autonomous Fire Fighting Robot Car developed using Arduino UN
 The robot detects fire using flame sensors, moves toward the fire source, and automatically sprays water to extinguish the fire.
 
 ---
+## 📸 Project Image
+
+![Fire Fighting Robot Car](WhatsApp%20Image%202026-05-07%20at%203.46.13%20PM.jpeg)
 
 # 🚀 Features
 
